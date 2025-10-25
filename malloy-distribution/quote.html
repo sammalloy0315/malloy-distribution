@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote · Malloy Distribution Services LLC</title>
+  <meta name="description" content="Request a freight quote from MDS.">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+<header class="container nav">
+    <div class="brand">
+      <a href="index.html" aria-label="Malloy Distribution Services">
+        <img src="assets/logo.png" alt="MDS logo" class="logo">
+      </a>
+      <nav class="navlinks" aria-label="Primary">
+        <a href="index.html" >Home</a>
+        <a href="about.html" >About</a>
+        <a href="quote.html" class="active">Quote</a>
+      </nav>
+    </div>
+    <div class="right">
+      <a class="btn" href="quote.html">Get a Quote</a>
+    </div>
+  </header><main class="container">
+    <section class="section" id="quote">
+      <div class="card">
+        <h1>Request a Quote</h1>
+        <p>Tell us about your shipment and our dispatch team will follow up quickly.</p>
+        <!-- Netlify Forms enabled -->
+        <form name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="quote">
+          <p style="display:none">
+            <label>Don’t fill this out if you're human: <input name="bot-field"></label>
+          </p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+            <p><label>Company<br><input type="text" name="company" required style="width:100%;padding:10px;border-radius:10px;border:1px solid rgba(148,163,184,.25);background:rgba(15,23,42,.6);color:var(--text)"></label></p>
+            <p><label>Contact Name<br><input type="text" name="name" required style="width:100%;padding:10px;border-radius:10px;border:1px solid rgba(148,163,184,.25);background:rgba(15,23,42,.6);color:var(--text)"></label></p>
+            <p><label>Email<br><input type="email" name="email" required style="width:100%;padding:10px;border-radius:10px;border:1px solid rgba(148,163,184,.25);background:rgba(15,23,42,.6);color:var(--text)"></label></p>
+            <p><label>Phone<br><input type="tel" name="phone" style="width:100%;padding:10px;border-radius:10px;border:1px solid rgba(148,163,184,.25);background:rgba(15,23,42,.6);color:var(--text)"></label></p>
+            <p><label>Pickup City/State<br><input type="text" name="pickup" required style="width:100%;padding:10px;border-radius:10px;border:1px solid rgba(148,163,184,.25);background:rgba(15,23,42,.6);color:var(--text)"></label></p>
+            <p><label>Dropoff City/State<br><input type="text" name="dropoff" required style="width:100%;padding:10px;border-radius:10px;border:1px solid rgba(148,163,184,.25);background:rgba(15,23,42,.6);color:var(--text)"></label></p>
+          </div>
+          <p><label>Cargo Details (weight, pallets, special handling)<br>
+            <textarea name="details" rows="6" required style="width:100%;padding:10px;border-radius:10px;border:1px solid rgba(148,163,184,.25);background:rgba(15,23,42,.6);color:var(--text)"></textarea>
+          </label></p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <button class="btn" type="submit">Send Request</button>
+            <a class="btn" href="mailto:sammalloy@malloydistributionservices.com" style="background:linear-gradient(180deg,#22c55e,#16a34a)">Email Dispatch</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main><footer class="container footer">
+    © <span id="year"></span> Malloy Distribution Services LLC · All rights reserved
+  </footer>
+  <script src="scripts/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body>
+</html>

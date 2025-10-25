@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Malloy Distribution Services LLC</title>
+  <meta name="description" content="Dependable box-truck distribution across the East Coast. On-time, transparent, and scalable logistics.">
+  <link rel="preload" as="image" href="assets/box-truck-mds.jpg">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header class="container nav">
+    <div class="brand">
+      <a href="index.html" aria-label="Malloy Distribution Services">
+        <img src="assets/logo.png" alt="MDS logo" class="logo">
+      </a>
+      <nav class="navlinks" aria-label="Primary">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html" >About</a>
+        <a href="quote.html" >Quote</a>
+      </nav>
+    </div>
+    <div class="right">
+      <a class="btn" href="quote.html">Get a Quote</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="home">
+      <div class="card">
+        <h1>Hauling Your Business Forward</h1>
+        <p>Dependable box-truck distribution along the East Coast. Transparent communication, on-time delivery, and flexible pricing to scale with your growth.</p>
+        <div class="badges">
+          <span class="badge">Amazon Relay Ready</span>
+          <span class="badge">Landstar Partner</span>
+          <span class="badge">Binghamton, NY</span>
+        </div>
+        <div style="margin-top:16px; display:flex; gap:12px; flex-wrap:wrap">
+          <a class="btn" href="#services">Our Services</a>
+          <a class="btn" href="#contact" style="background:linear-gradient(180deg,#22c55e,#16a34a)">Contact Dispatch</a>
+        </div>
+      </div>
+      <div class="hero-media" aria-label="Box truck hero image">
+        <!-- Replace the file at assets/box-truck-mds.jpg with a photorealistic image
+             showing a white 26' box truck featuring the full name:
+             'Malloy Distribution Services LLC' printed cleanly on the box side. -->
+        <img src="assets/box-truck-mds.jpg" alt="Malloy Distribution Services LLC box truck">
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="grid">
+        <div class="card">
+          <h3>Regional Distribution</h3>
+          <p>Daily & on-demand routes across NY and the East Coast with live dispatch updates.</p>
+        </div>
+        <div class="card">
+          <h3>Transparent Pricing</h3>
+          <p>Per-mile and commission-based options that fit seasonal and peak volumes.</p>
+        </div>
+        <div class="card">
+          <h3>On‑Time Reliability</h3>
+          <p>Pro drivers, well-maintained equipment, and on-time delivery performance.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="card">
+        <h3>Contact Dispatch</h3>
+        <p>Email: <a href="mailto:sammalloy@malloydistributionservices.com">sammalloy@malloydistributionservices.com</a></p>
+        <p>Phone: <a href="tel:+16072069148">607‑206‑9148</a></p>
+        <p>Location: Binghamton, NY</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    © <span id="year"></span> Malloy Distribution Services LLC · All rights reserved
+  </footer>
+
+  <script src="scripts/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body>
+</html>
